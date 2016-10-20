@@ -1,4 +1,3 @@
-@(TheBeast-规划)
 # APP结构
 
 v1.0.161014 by nuomi
